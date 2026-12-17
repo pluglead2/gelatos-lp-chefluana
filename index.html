@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>120 Gelatos e Sorvetes Caseiros Cremosos | Chef Luana</title>
+  <meta name="description" content="Faça gelatos cremosos e econômicos em casa, sem sorveteira. 120 receitas explicadas passo a passo.">
+  <link rel="preconnect" href="https://cheflusorvete.vercel.app">
+  <link rel="preload" as="image" href="banner-mesa-quadrado.webp"
+        imagesrcset="banner-mesa-quadrado-640.webp 640w, banner-mesa-quadrado.webp 1050w"
+        imagesizes="(max-width: 639px) min(calc(100vw - 32px), 42svh), 773px">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1032810699898150');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1032810699898150&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    :root{
+      --green:#07565c; --green-dark:#05454a; --deep:#102738; --navy:#20445a;
+      --cream:#edf5f4; --mint:#d9e8dc; --price:#15803d; --red:#dc2626;
+      --text:#3f4b4f; --muted:#6b7478; --stone:#44403c;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--text);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    img{max-width:100%;height:auto;display:block}
+    h1,h2,h3{line-height:1.2;font-weight:900}
+    .wrap{max-width:64rem;margin:0 auto}
+    .center{text-align:center}
+    section{padding:2.5rem 1rem}
+    .h2{font-size:clamp(1.55rem,5.5vw,2.25rem);color:var(--green);text-align:center;margin-bottom:1.25rem;text-wrap:balance}
+
+    /* Botões */
+    .btn{display:inline-flex;align-items:center;justify-content:center;max-width:100%;background:var(--green);color:#fff;text-decoration:none;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;text-align:center;text-wrap:balance;font-size:clamp(1.05rem,2.6vw,1.6rem);padding:1.25rem 3.5rem;border-radius:.85rem;box-shadow:0 8px 20px rgba(7,86,92,.28);transition:transform .15s,background .15s;animation:pulse 2.2s ease-in-out infinite}
+    .btn:hover{background:var(--green-dark);transform:translateY(-3px)}
+    .btn-sm{font-size:clamp(.95rem,2.2vw,1.4rem);padding:1.1rem 2.8rem}
+    @keyframes pulse{0%,100%{box-shadow:0 8px 20px rgba(7,86,92,.28),0 0 0 0 rgba(7,86,92,.35)}50%{box-shadow:0 8px 20px rgba(7,86,92,.28),0 0 0 10px rgba(7,86,92,0)}}
+    a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+
+    /* Topo */
+    .topbar{position:sticky;top:0;z-index:50;background:var(--green);color:#fff;text-align:center;font-weight:700;font-size:.95rem;padding:.65rem .75rem;box-shadow:0 2px 6px rgba(0,0,0,.15);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+    /* 1. Hero */
+    .hero{padding:2.75rem 1rem 2.5rem;text-align:center}
+    .hero h1{font-size:clamp(1.7rem,7.2vw,4.4rem);letter-spacing:-.02em;color:var(--deep);max-width:52rem;margin:0 auto .75rem;line-height:1.15}
+    .hero h1 span{color:var(--green)}
+    .hero .sub{font-size:clamp(1rem,2.4vw,1.25rem);font-weight:600;color:#555;max-width:42rem;margin:0 auto .6rem}
+    .hero-img{width:100%;max-width:48.3rem;margin:0 auto;border-radius:1.5rem;box-shadow:0 22px 45px rgba(0,0,0,.2);aspect-ratio:1/1}
+    .hero .desc{font-size:clamp(.95rem,2vw,1.1rem);font-weight:500;color:#555;max-width:36rem;margin:.9rem auto .4rem}
+    .old{color:var(--red);font-weight:500;font-size:1.05rem}
+    .old s{font-weight:600}
+    .price{color:var(--price);font-weight:900;font-size:clamp(3rem,9vw,3.9rem);line-height:1.1;margin-bottom:1.4rem}
+    .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem;margin-top:1.8rem;font-size:.875rem;color:var(--muted)}
+
+    /* 2. Benefícios */
+    .benefits{background:#f9f9f7;padding-top:1.75rem}
+    .benefits .h2{color:var(--deep);margin-bottom:.75rem}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+    .benefit-list{list-style:none;max-width:36rem;margin:0 auto 1rem;text-align:left}
+    .benefit-list li{display:flex;align-items:center;gap:.65rem;background:#fff;border:1px solid #e7e5e4;border-radius:.8rem;padding:.6rem .75rem;font-size:.9rem;font-weight:500;color:var(--stone);line-height:1.35;box-shadow:0 1px 4px rgba(0,0,0,.03)}
+    .ico{flex:0 0 2.25rem;height:2.25rem;display:grid;place-items:center;border-radius:.55rem;background:linear-gradient(135deg,#fff7ed,#fef3c7);font-size:1.1rem}
+
+    /* 3. Receitas */
+    .recipes{background:var(--mint);padding-top:1.75rem}
+    .recipe-grid{max-width:48rem;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+    .recipe{border-radius:1rem;overflow:hidden;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.12)}
+    .recipe img{width:100%;height:16rem;object-fit:cover;background:#eef3ef}
+    .recipe figcaption{display:flex;align-items:center;justify-content:center;text-align:center;min-height:3.5rem;padding:.45rem .4rem;color:var(--deep);font-weight:750;font-size:clamp(.8rem,3.2vw,1rem);line-height:1.18;text-wrap:balance}
+
+    /* 4. Coleção */
+    .card{background:#fff;border:1px solid #e7e5e4;border-radius:1.5rem;box-shadow:0 22px 45px rgba(0,0,0,.12);padding:2rem}
+    .collection .h2{color:#292524;margin-bottom:.5rem}
+    .collection-img{width:100%;max-width:54rem;margin:1.25rem auto;filter:drop-shadow(0 18px 24px rgba(0,0,0,.18))}
+    .collection p.lead{text-align:center;color:#57534e;font-size:1.05rem;margin-bottom:1.25rem}
+    .checklist{list-style:none;max-width:36rem;margin:0 auto 1.5rem;display:grid;gap:.45rem}
+    .checklist li{display:flex;align-items:center;gap:.6rem;background:#f3f7f6;border:1px solid #dce9e7;border-radius:.7rem;padding:.6rem .8rem;color:#213b41;font-size:.95rem;font-weight:650}
+    .checklist li span{flex:none;display:grid;place-items:center;width:1.4rem;height:1.4rem;border-radius:50%;background:#deeee8;color:var(--green);font-weight:900;font-size:.8rem}
+
+    /* 5. Para quem é */
+    .forwho .h2{margin-bottom:1.5rem}
+    .forwho-list{list-style:none;max-width:56rem;margin:0 auto;gap:.6rem}
+    .forwho-list li{display:flex;align-items:center;gap:.65rem;background:linear-gradient(90deg,var(--cream),#fff);border:1px solid #f0eeec;border-radius:.8rem;padding:.7rem .9rem;font-size:.95rem;font-weight:500;color:var(--stone);line-height:1.35}
+    .chk{flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:rgba(32,68,90,.15);display:grid;place-items:center;color:var(--navy)}
+    .chk svg{width:.9rem;height:.9rem}
+
+    /* 6. Bônus */
+    .bonus{background:var(--cream);text-align:center}
+    .pill{display:inline-block;background:var(--navy);color:#fff;font-size:.8rem;font-weight:800;text-transform:uppercase;padding:.4rem 1rem;border-radius:999px;margin-bottom:.6rem}
+    .bonus h2{font-size:clamp(1.6rem,5.8vw,3rem);color:var(--green);margin-bottom:2rem;text-wrap:balance}
+    .bonus h2 span{color:var(--navy);display:block}
+    .bonus-list{max-width:48rem;margin:0 auto 2rem;display:flex;flex-direction:column;gap:.9rem}
+    .bonus-item{display:flex;align-items:center;gap:1rem;background:#fff;border-radius:1rem;box-shadow:0 4px 12px rgba(0,0,0,.08);overflow:hidden;text-align:left}
+    .bonus-item img{flex:none;width:9rem;background:#faf0df;align-self:stretch;object-fit:contain;padding-top:1rem}
+    .bonus-body{flex:1;min-width:0;padding:0 1.25rem 1rem 0}
+    .bonus-label{display:inline-flex;background:#ffead6;color:#a43d0e;border:1px solid #ffcca7;border-top:0;border-radius:0 0 .45rem .45rem;padding:.16rem .55rem;margin-bottom:.4rem;font-size:.68rem;font-weight:900;letter-spacing:.06em}
+    .bonus-body h3{font-size:1.25rem;color:#141414;margin-bottom:.35rem}
+    .bonus-body p{font-size:.9rem;color:#57534e;line-height:1.4;margin-bottom:.6rem}
+    .bonus-price{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+    .bonus-price s{color:#a8a29e;font-weight:700;font-size:.9rem}
+    .free{display:inline-flex;background:#dcfce7;color:var(--green);font-size:.85rem;font-weight:900;text-transform:uppercase;padding:.25rem .75rem;border-radius:999px}
+    .bonus-total{max-width:48rem;margin:0 auto;background:var(--green);color:#fff;font-weight:900;text-transform:uppercase;border-radius:1rem;padding:1.2rem 1.25rem;font-size:clamp(1.05rem,3vw,1.5rem);box-shadow:0 8px 18px rgba(0,0,0,.15)}
+
+    /* 7. Oferta */
+    #oferta{background:var(--green);scroll-margin-top:44px;padding:2.75rem 1rem}
+    #oferta > .wrap > h2{font-size:clamp(1.8rem,6vw,3rem);color:#fff;text-align:center;text-transform:uppercase;margin-bottom:.5rem}
+    .offer-sub{text-align:center;color:rgba(255,255,255,.9);font-weight:600;font-size:1.05rem;margin-bottom:1.5rem}
+    .plans{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+    .plan{position:relative;background:#fff;border-radius:1.5rem;box-shadow:0 20px 40px rgba(0,0,0,.25);border-top:10px solid var(--navy);padding:2rem;display:flex;flex-direction:column}
+    .plan.premium{border-top-color:#16a34a}
+    .tag{display:flex;justify-content:center;margin-bottom:.6rem}
+    .tag span{display:inline-flex;gap:.4rem;font-weight:900;text-transform:uppercase;font-size:.85rem;padding:.45rem 1.1rem;border-radius:999px;background:#ffedd5;color:var(--navy)}
+    .premium .tag span{background:var(--navy);color:#fff}
+    .ribbon{position:absolute;top:.6rem;right:.6rem;background:var(--red);color:#fff;font-weight:900;text-transform:uppercase;font-size:.72rem;padding:.25rem .7rem;border-radius:999px;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+    .plan h3{text-align:center;font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--navy);margin-bottom:1.25rem}
+    .plan ul{list-style:none;display:grid;gap:.65rem;margin-bottom:1.25rem}
+    .plan li{display:flex;align-items:flex-start;gap:.5rem;font-weight:600;font-size:1rem;line-height:1.35;color:#2b2b2b}
+    .plan li svg{flex:none;width:1.4rem;height:1.4rem}
+    .plan li .gift{flex:none;width:1.4rem;text-align:center;font-size:1.1rem;line-height:1.2}
+    .bonus-title{text-align:center;color:var(--navy);font-weight:900;text-transform:uppercase;margin:.25rem 0 .6rem}
+    .plan-foot{margin-top:auto;text-align:center;padding-top:1rem}
+    .plan-foot .from{color:var(--red);text-decoration:line-through;font-weight:700}
+    .plan-foot .val{color:var(--price);font-weight:900;font-size:clamp(3rem,6vw,4.3rem);line-height:1;margin:.4rem 0 1rem}
+    .plan .btn{width:100%;padding:1.2rem 1rem}
+    .whats{max-width:36rem;margin:1.5rem auto 0;background:#16a34a;color:#fff;border:2px solid rgba(255,255,255,.2);border-radius:1rem;padding:1rem;text-align:center;box-shadow:0 8px 18px rgba(0,0,0,.15)}
+    .whats .em{width:3rem;height:3rem;margin:0 auto .5rem;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-size:1.5rem}
+    .whats strong{display:block;font-size:1.15rem;font-weight:900}
+    .whats p{font-size:.9rem;opacity:.9}
+
+    /* 8. Depoimentos */
+    .testimonials{background:var(--cream);text-align:center}
+    .testimonials .h2{margin-bottom:.4rem}
+    .hint{font-size:.95rem;color:#3e5c60;margin-bottom:1.2rem}
+    .carousel{position:relative;max-width:390px;margin:0 auto;padding:0 27px}
+    .c-window{overflow:hidden;border-radius:16px;border:1px solid #cbdedb;box-shadow:0 10px 28px rgba(16,39,56,.09);background:#fff;touch-action:pan-y}
+    .c-track{display:flex;transition:transform .6s cubic-bezier(.22,.61,.36,1)}
+    .c-track img{flex:0 0 100%;width:100%;aspect-ratio:941/1672;object-fit:cover;background:#f3f7f6}
+    .c-arrow{position:absolute;top:47%;width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:var(--green);color:#fff;font-size:28px;line-height:1;box-shadow:0 3px 12px rgba(16,39,56,.2);cursor:pointer;display:grid;place-items:center}
+    .c-arrow::before{content:"";position:absolute;inset:-6px}
+    .c-prev{left:5px}.c-next{right:5px}
+    .c-dots{display:flex;justify-content:center;gap:2px;margin-top:.75rem}
+    .c-dots button{width:32px;height:40px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center}
+    .c-dots button::after{content:"";width:8px;height:8px;border-radius:50%;background:#aec5c2;transition:width .25s}
+    .c-dots button[aria-current="true"]::after{width:22px;border-radius:8px;background:var(--green)}
+
+    /* 9. Garantia */
+    .guarantee{background:var(--cream);padding-top:1rem}
+    .g-card{max-width:48rem;margin:0 auto;background:#fff;border:1px solid #f0eeec;border-radius:1.5rem;box-shadow:0 18px 36px rgba(0,0,0,.1);display:flex;align-items:center;gap:1.5rem;padding:1.5rem 1.75rem}
+    .g-shield{flex:none;font-size:3.5rem;filter:drop-shadow(0 6px 14px rgba(32,68,90,.25))}
+    .g-badge{display:inline-flex;gap:.35rem;background:rgba(7,86,92,.1);color:var(--green);font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:.3rem .7rem;border-radius:999px;margin-bottom:.5rem}
+    .g-card h2{font-size:clamp(1.3rem,3vw,1.6rem);color:var(--green);margin-bottom:.4rem}
+    .g-card p{font-size:.98rem;line-height:1.55;margin-bottom:1rem}
+    .g-card p b{color:var(--navy)}
+
+    /* 10. Como recebe */
+    .receive .h2{margin-bottom:.25rem}
+    .receive .note{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:1.25rem}
+    .receive-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;max-width:56rem;margin:0 auto}
+    .r-card{background:linear-gradient(135deg,var(--cream),#fff);border:1px solid #f0eeec;border-radius:1rem;padding:1.1rem .75rem;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+    .r-card .em{width:3rem;height:3rem;margin:0 auto .5rem;border-radius:1rem;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08);display:grid;place-items:center;font-size:1.5rem}
+    .r-card h3{font-size:1rem;color:var(--green)}
+    .r-card p{font-size:.82rem;color:var(--muted);margin-top:.15rem}
+
+    /* 11. FAQ */
+    .faq{background:var(--cream)}
+    .faq .kicker{display:block;text-align:center;font-size:.72rem;font-weight:800;letter-spacing:.15em;color:var(--navy);margin-bottom:.3rem}
+    .faq-box{max-width:42rem;margin:0 auto;background:#fff;border:1px solid #f0eeec;border-radius:1rem;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+    .faq details+details{border-top:1px solid #f0eeec}
+    .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:1rem 1.15rem;font-weight:600;font-size:1rem;color:var(--green);line-height:1.35}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary .arr{flex:none;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--cream);color:var(--green);display:grid;place-items:center;transition:transform .3s,background .3s}
+    .faq summary .arr svg{width:.9rem;height:.9rem}
+    .faq details[open] summary{color:var(--navy)}
+    .faq details[open] summary .arr{transform:rotate(180deg);background:var(--navy);color:#fff}
+    .faq details p{padding:0 1.15rem 1.1rem;font-size:.95rem;line-height:1.6}
+    .btn-faq{background:#314677;box-shadow:0 8px 20px rgba(49,70,119,.3);animation:none;font-size:1.05rem;padding:1.15rem 2.25rem;margin-top:1.25rem}
+    .btn-faq:hover{background:#26375e}
+
+    footer{background:var(--deep);color:rgba(255,255,255,.8);text-align:center;padding:2.5rem 1rem;font-size:.9rem}
+    footer strong{display:block;color:#fff;font-size:1rem;margin-bottom:.4rem}
+
+    /* ===== Celular ===== */
+    @media (max-width:767px){
+      .plans{grid-template-columns:1fr;gap:1.5rem;max-width:28rem;margin:0 auto}
+      .receive-grid{grid-template-columns:1fr 1fr}
+      .forwho-list{grid-template-columns:1fr}
+      .recipe img{height:11rem}
+      .card{padding:1.5rem 1.1rem}
+      .g-card{flex-direction:column;text-align:center;gap:.75rem;padding:1.5rem 1.15rem}
+    }
+    @media (max-width:639px){
+      section{padding:2rem 1rem}
+      .topbar{font-size:.8rem}
+      .hero{padding-top:1.75rem}
+      .hero h1{margin-bottom:.5rem}
+      .hero .sub{font-size:1rem;line-height:1.3}
+      /* imagem menor para preço e botão aparecerem logo na primeira tela */
+      .hero-img{width:auto;max-height:42svh}
+      .hero .price{margin-bottom:1rem}
+      .btn{width:100%;padding:1.15rem 1rem}
+      .benefit-list{grid-template-columns:1fr}
+      .benefit-list li,.forwho-list li{font-size:.98rem}
+      .trust{flex-direction:column;gap:.35rem}
+      .bonus-item{gap:.75rem}
+      .bonus-item img{width:6rem}
+      .bonus-body{padding:0 .85rem .85rem 0}
+      .bonus-body h3{font-size:1.05rem}
+      .bonus-body p{font-size:.88rem}
+      .collection-img{width:calc(100% + 1.2rem);max-width:none;margin-left:-.6rem}
+      .plan{padding:1.6rem 1.15rem 1.4rem}
+      .premium .tag{margin-top:1.2rem}
+    }
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      .btn{animation:none}
+      .c-track,.faq summary .arr{transition:none}
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">🍨 Chef Luana · Coleção de sobremesas geladas</div>
+
+<!-- 1. HERO -->
+<section class="hero">
+  <h1>120 Gelatos e Sorvetes <span>Caseiros Cremosos</span></h1>
+  <p class="sub">Faça gelatos cremosos e econômicos em casa, sem sorveteira.</p>
+  <img class="hero-img"
+       src="banner-mesa-quadrado.webp"
+       srcset="banner-mesa-quadrado-640.webp 640w, banner-mesa-quadrado.webp 1050w"
+       sizes="(max-width: 639px) min(calc(100vw - 32px), 42svh), 773px"
+       width="1050" height="1050" fetchpriority="high" decoding="async"
+       alt="Livro e app com 120 receitas de gelatos e sorvetes da Chef Luana">
+  <p class="desc">De chocolate e morango a pistache: varie a sobremesa com receitas explicadas passo a passo.</p>
+  <p class="old"><s>De R$97,00</s> por apenas</p>
+  <p class="price">R$10</p>
+  <a class="btn" href="#oferta">Quero as 120 receitas</a>
+  <div class="trust">
+    <span>📱 Acesso imediato no WhatsApp</span>
+    <span>🔒 Compra 100% Segura</span>
+    <span>🛡️ 15 Dias de Garantia Total</span>
+  </div>
+</section>
+
+<!-- 2. BENEFÍCIOS -->
+<section class="benefits center">
+  <h2 class="h2">Benefícios do Produto:</h2>
+  <ul class="benefit-list grid2">
+    <li><span class="ico">🍨</span>120 receitas de gelatos e sorvetes</li>
+    <li><span class="ico">⏱️</span>Preparo explicado em etapas</li>
+    <li><span class="ico">📖</span>Clássicos como chocolate e flocos</li>
+    <li><span class="ico">🍓</span>Sabores de frutas e castanhas</li>
+    <li><span class="ico">💚</span>Combinações para variar a sobremesa</li>
+    <li><span class="ico">✨</span>Orientações para congelar e servir</li>
+    <li><span class="ico">👨‍👩‍👧</span>Ideias para compartilhar em família</li>
+    <li><span class="ico">📱</span>Consulte no celular ou imprima</li>
+    <li><span class="ico">🥄</span>Da base à finalização</li>
+  </ul>
+  <a class="btn btn-sm" href="#oferta">Pegar minhas receitas</a>
+</section>
+
+<!-- 3. RECEITAS -->
+<section class="recipes">
+  <h2 class="h2">Veja algumas receitas que você vai aprender:</h2>
+  <div class="recipe-grid">
+    <figure class="recipe"><img src="gelato-receita-01.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de chocolate (ilustração)"><figcaption>Gelato de chocolate com raspas</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-02.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de flocos (ilustração)"><figcaption>Sorvete de flocos na casquinha</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-03.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de morango (ilustração)"><figcaption>Gelato de morango mesclado</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-04.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de doce de leite (ilustração)"><figcaption>Gelato com calda de doce de leite</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-05.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de leite em pó (ilustração)"><figcaption>Sorvete cremoso de leite em pó</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-06.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de coco (ilustração)"><figcaption>Sorvete de coco com lascas</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-07.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de maracujá (ilustração)"><figcaption>Gelato de maracujá com polpa</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-08.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de pistache (ilustração)"><figcaption>Gelato de pistache com crocante</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-09.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de baunilha (ilustração)"><figcaption>Gelato de baunilha em fava</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-10.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de café (ilustração)"><figcaption>Gelato de café com espresso</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-11.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de paçoca (ilustração)"><figcaption>Sorvete de paçoca com farofa</figcaption></figure>
+    <figure class="recipe"><img src="gelato-receita-12.webp" width="362" height="362" loading="lazy" decoding="async" alt="Gelato de limão (ilustração)"><figcaption>Gelato de limão com raspas</figcaption></figure>
+  </div>
+</section>
+
+<!-- 4. COLEÇÃO -->
+<section class="collection">
+  <div class="wrap card">
+    <h2 class="h2">+ 108 OUTRAS receitas incríveis da Chef Luana!</h2>
+    <img class="collection-img"
+         src="colecao-gelatos.webp"
+         srcset="colecao-gelatos-640.webp 640w, colecao-gelatos.webp 1120w"
+         sizes="(max-width: 639px) 100vw, 864px"
+         width="1120" height="747" loading="lazy" decoding="async"
+         alt="Livro, prévia digital e capas da coleção de gelatos Chef Luana">
+    <p class="lead">Receitas divididas por categorias:</p>
+    <ul class="checklist">
+      <li><span aria-hidden="true">✓</span>Clássicos de sorveteria caseira</li>
+      <li><span aria-hidden="true">✓</span>Gelatos de chocolate e cacau</li>
+      <li><span aria-hidden="true">✓</span>Sorvetes de frutas e cítricos</li>
+      <li><span aria-hidden="true">✓</span>Pistache, castanhas e crocantes</li>
+      <li><span aria-hidden="true">✓</span>Cremes de leite e doce de leite</li>
+      <li><span aria-hidden="true">✓</span>Sabores de café e especiarias</li>
+      <li><span aria-hidden="true">✓</span>Coco, paçoca e sabores brasileiros</li>
+      <li><span aria-hidden="true">✓</span>Sorvetes com caldas e mesclas</li>
+    </ul>
+    <div class="center"><a class="btn btn-sm" href="#oferta">Quero todas as 120 receitas</a></div>
+  </div>
+</section>
+
+<!-- 5. PARA QUEM É -->
+<section class="forwho" style="padding-top:1rem">
+  <h2 class="h2">Esse livro é perfeito para você que:</h2>
+  <ul class="forwho-list grid2">
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Já tentou fazer sorvete e ele ficou duro</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Quer variar a sobremesa em casa</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Gosta de receitas explicadas em etapas</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Quer entender melhor o congelamento</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Adora os sabores clássicos</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Gosta de testar novas combinações</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Quer surpreender a família na sobremesa</li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Gosta de servir algo especial para visitas</li>
+  </ul>
+</section>
+
+<!-- 6. BÔNUS -->
+<section class="bonus">
+  <span class="pill">🎁 Presente Especial</span>
+  <h2>NA EDIÇÃO PREMIUM, RECEBA <span>+ 6 bônus exclusivos:</span></h2>
+  <div class="bonus-list">
+    <div class="bonus-item"><img src="bonus-1.webp" width="430" height="512" loading="lazy" decoding="async" alt="Capa do bônus Lista de Compras por Sabor"><div class="bonus-body"><span class="bonus-label">BÔNUS 1</span><h3>Lista de Compras por Sabor</h3><p>Organize os ingredientes antes de preparar seu sabor escolhido.</p><div class="bonus-price"><s>R$ 29,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+    <div class="bonus-item"><img src="bonus-2.webp" width="434" height="512" loading="lazy" decoding="async" alt="Capa do bônus Combinações para Servir e Compartilhar"><div class="bonus-body"><span class="bonus-label">BÔNUS 2</span><h3>Combinações para Servir e Compartilhar</h3><p>Ideias para combinar sabores e montar a sobremesa.</p><div class="bonus-price"><s>R$ 49,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+    <div class="bonus-item"><img src="bonus-3.webp" width="430" height="512" loading="lazy" decoding="async" alt="Capa do bônus Guia de Congelamento e Serviço"><div class="bonus-body"><span class="bonus-label">BÔNUS 3</span><h3>Guia de Congelamento e Serviço</h3><p>Cuidados para congelar e servir os gelatos.</p><div class="bonus-price"><s>R$ 27,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+    <div class="bonus-item"><img src="bonus-4.webp" width="430" height="512" loading="lazy" decoding="async" alt="Capa do bônus Caldas e Coberturas Caseiras"><div class="bonus-body"><span class="bonus-label">BÔNUS 4</span><h3>Caldas e Coberturas Caseiras</h3><p>Receitas para finalizar suas taças.</p><div class="bonus-price"><s>R$ 24,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+    <div class="bonus-item"><img src="bonus-5.webp" width="434" height="512" loading="lazy" decoding="async" alt="Capa do bônus Guia de Textura"><div class="bonus-body"><span class="bonus-label">BÔNUS 5</span><h3>Guia de Textura</h3><p>Entenda o que observar na mistura e no congelamento.</p><div class="bonus-price"><s>R$ 39,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+    <div class="bonus-item"><img src="bonus-6.webp" width="430" height="512" loading="lazy" decoding="async" alt="Capa do bônus Sobremesas Montadas com Sorvete"><div class="bonus-body"><span class="bonus-label">BÔNUS 6</span><h3>Sobremesas Montadas com Sorvete</h3><p>Ideias para usar o sorvete em sobremesas de colher.</p><div class="bonus-price"><s>R$ 34,90</s><span class="free">✓ Grátis Hoje</span></div></div></div>
+  </div>
+  <div class="bonus-total">💚 Valor total dos bônus → Tudo grátis hoje!</div>
+</section>
+
+<!-- 7. OFERTA -->
+<section id="oferta">
+  <div class="wrap">
+    <h2>Escolha seu plano</h2>
+    <p class="offer-sub">Pagamento único · Acesso pelo WhatsApp</p>
+    <div class="plans">
+
+      <div class="plan">
+        <div class="tag"><span>⚡ Oferta Básica</span></div>
+        <h3>120 Gelatos e Sorvetes Caseiros Cremosos</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>120 receitas de gelatos e sorvetes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Preparo explicado em etapas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Acesso Vitalício</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Acesso pelo WhatsApp após o pagamento</li>
+        </ul>
+        <div class="plan-foot">
+          <p class="from">De R$ 97,00 por apenas</p>
+          <p class="val">R$ 10</p>
+          <a class="btn" data-checkout href="https://pay.wiapy.com/x9HF_rt6m6n" target="_blank" rel="noopener">Comprar Agora</a>
+        </div>
+      </div>
+
+      <div class="plan premium" id="super-offer">
+        <span class="ribbon">Coleção Completa</span>
+        <div class="tag"><span>🔥 Super Oferta</span></div>
+        <h3>250 Gelatos e Sorvetes Caseiros Cremosos Premium</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>250 receitas Premium</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>As 120 receitas da Básica</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Mais 130 receitas na Premium</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Preparo explicado em etapas</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Acesso Vitalício</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#07565c" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>Acesso pelo WhatsApp após o pagamento</li>
+        </ul>
+        <p class="bonus-title">Bônus Exclusivos!</p>
+        <ul>
+          <li><span class="gift">🎁</span>Lista de Compras por Sabor</li>
+          <li><span class="gift">🎁</span>Combinações para Servir e Compartilhar</li>
+          <li><span class="gift">🎁</span>Guia de Congelamento e Serviço</li>
+          <li><span class="gift">🎁</span>Caldas e Coberturas Caseiras</li>
+          <li><span class="gift">🎁</span>Guia de Textura</li>
+          <li><span class="gift">🎁</span>Sobremesas Montadas com Sorvete</li>
+        </ul>
+        <div class="plan-foot">
+          <p class="from">De R$ 197,00 por apenas</p>
+          <p class="val">R$ 18</p>
+          <a class="btn" data-checkout href="https://pay.wiapy.com/a3I_KokEWqq" target="_blank" rel="noopener">Comprar Agora</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="whats">
+      <div class="em">📲</div>
+      <strong>Acesso IMEDIATO no WHATSAPP!</strong>
+      <p>Você recebe o acesso após a confirmação do pagamento</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. DEPOIMENTOS -->
+<section class="testimonials" id="depoimentos" aria-label="Depoimentos da coleção">
+  <h2 class="h2">Avaliações da coleção</h2>
+  <p class="hint">Veja os relatos de quem já preparou →</p>
+  <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Cinco depoimentos de clientes" tabindex="0">
+    <div class="c-window">
+      <div class="c-track">
+        <img src="depoimento-1.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Depoimento de cliente, imagem 1">
+        <img src="depoimento-2.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Depoimento de cliente, imagem 2">
+        <img src="depoimento-3.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Depoimento de cliente, imagem 3">
+        <img src="depoimento-4.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Depoimento de cliente, imagem 4">
+        <img src="depoimento-5.webp" width="941" height="1672" loading="lazy" decoding="async" alt="Depoimento de cliente, imagem 5">
+      </div>
+    </div>
+    <button class="c-arrow c-prev" type="button" aria-label="Depoimento anterior">‹</button>
+    <button class="c-arrow c-next" type="button" aria-label="Próximo depoimento">›</button>
+  </div>
+  <div class="c-dots" aria-label="Escolher depoimento"></div>
+</section>
+
+<!-- 9. GARANTIA -->
+<section class="guarantee">
+  <div class="g-card">
+    <div class="g-shield" aria-hidden="true">🛡️</div>
+    <div>
+      <span class="g-badge">🛡️ Risco Zero</span>
+      <h2>Garantia Incondicional de 15 Dias</h2>
+      <p>Teste as receitas por 15 dias. Se não ficar 100% satisfeito(a), devolvemos <b>todo o seu dinheiro</b>, sem perguntas.</p>
+      <a class="btn btn-sm" href="#oferta">Quero comprar com segurança</a>
+    </div>
+  </div>
+</section>
+
+<!-- 10. COMO RECEBE -->
+<section class="receive">
+  <h2 class="h2">Como você vai <span style="color:var(--navy)">RECEBER:</span></h2>
+  <p class="note">Consulte o material no formato que preferir</p>
+  <div class="receive-grid">
+    <div class="r-card"><div class="em">📱</div><h3>No Celular</h3><p>Acesse onde estiver</p></div>
+    <div class="r-card"><div class="em">💻</div><h3>No Computador</h3><p>Tela grande pra cozinhar</p></div>
+    <div class="r-card"><div class="em">🖨️</div><h3>Para Imprimir</h3><p>Seu caderno de receitas</p></div>
+    <div class="r-card"><div class="em">⚡</div><h3>Pelo WhatsApp</h3><p>Após o pagamento</p></div>
+  </div>
+</section>
+
+<!-- 11. FAQ -->
+<section class="faq">
+  <span class="kicker">FAQ</span>
+  <h2 class="h2">Dúvidas Frequentes</h2>
+  <div class="faq-box">
+    <details open><summary>O que vem na coleção?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>Receitas de gelatos e sorvetes para preparar em casa.</p></details>
+    <details><summary>Qual a diferença entre os planos?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>A Básica tem 120 receitas. A Premium reúne essas 120 e mais 130, totalizando 250.</p></details>
+    <details><summary>É um livro físico?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>É um material digital.</p></details>
+    <details><summary>Posso consultar no celular?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>Sim, você pode consultar o material digital no celular ou computador.</p></details>
+    <details><summary>Preciso ter experiência?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>O preparo é apresentado em etapas para você acompanhar no seu ritmo.</p></details>
+    <details><summary>O congelamento faz parte do tempo?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>O preparo e o congelamento são etapas diferentes. Consulte as instruções de cada receita.</p></details>
+    <details><summary>Que sabores vou encontrar?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>A seleção inclui clássicos como chocolate, flocos e morango e opções como pistache e maracujá.</p></details>
+    <details><summary>Como recebo?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>O acesso é enviado pelo WhatsApp após a confirmação do pagamento.</p></details>
+    <details><summary>Qual é o prazo de garantia?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>A garantia é de 15 dias.</p></details>
+    <details><summary>Posso imprimir?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>Sim, você pode imprimir as páginas que quiser consultar na cozinha.</p></details>
+  </div>
+  <div class="center"><a class="btn btn-faq" href="#oferta">Ver Oferta</a></div>
+</section>
+
+<footer>
+  <strong>120 Gelatos e Sorvetes Caseiros Cremosos</strong>
+  © 2026 Todos os direitos reservados.
+</footer>
+
+<script>
+/* Repasse de UTMs para o checkout
+   Copia os parâmetros do endereço da página (utm_source, utm_medium, utm_campaign,
+   utm_content, utm_term, fbclid etc.) para os links de checkout da Wiapy.
+   Também guarda as UTMs na sessão, caso o visitante navegue e a URL perca os parâmetros. */
+(()=>{
+  const KEY='lp_params';
+  let params=new URLSearchParams(location.search);
+  try{
+    if([...params.keys()].length){sessionStorage.setItem(KEY,params.toString());}
+    else{const saved=sessionStorage.getItem(KEY);if(saved)params=new URLSearchParams(saved);}
+  }catch(e){}
+  function decorate(a){
+    try{
+      const url=new URL(a.getAttribute('href'));
+      params.forEach((v,k)=>{if(v!==''&&!url.searchParams.get(k))url.searchParams.set(k,v);});
+      a.href=url.toString();
+    }catch(e){}
+  }
+  document.querySelectorAll('a[data-checkout]').forEach(a=>{
+    decorate(a);
+    a.addEventListener('click',()=>decorate(a));
+  });
+})();
+
+/* Carrossel de depoimentos: setas, bolinhas, deslizar com o dedo e troca automática */
+(()=>{
+  const sec=document.getElementById('depoimentos');
+  const track=sec.querySelector('.c-track');
+  const slides=[...track.children];
+  const dotsBox=sec.querySelector('.c-dots');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let i=0,timer,inView=false,hold=false;
+  const dots=slides.map((_,n)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ver depoimento '+(n+1));b.onclick=()=>show(n);dotsBox.appendChild(b);return b;});
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    track.style.transform='translateX(-'+i*100+'%)';
+    slides.forEach((s,k)=>s.setAttribute('aria-hidden',String(k!==i)));
+    dots.forEach((d,k)=>d.setAttribute('aria-current',String(k===i)));
+    schedule();
+  }
+  function schedule(){clearTimeout(timer);if(!reduced&&inView&&!hold&&!document.hidden)timer=setTimeout(()=>show(i+1),6500);}
+  sec.querySelector('.c-next').onclick=()=>show(i+1);
+  sec.querySelector('.c-prev').onclick=()=>show(i-1);
+  sec.querySelector('.carousel').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1));}});
+  let x0=null;
+  const win=sec.querySelector('.c-window');
+  win.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;hold=true;schedule();},{passive:true});
+  win.addEventListener('touchend',e=>{if(x0!==null){const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));}x0=null;hold=false;schedule();});
+  sec.addEventListener('mouseenter',()=>{hold=true;schedule();});
+  sec.addEventListener('mouseleave',()=>{hold=false;schedule();});
+  document.addEventListener('visibilitychange',schedule);
+  new IntersectionObserver(en=>{inView=en[0].isIntersecting;schedule();},{threshold:.2}).observe(sec);
+  show(0);
+})();
+</script>
+</body>
+</html>
