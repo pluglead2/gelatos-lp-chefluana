@@ -120,6 +120,7 @@
     /* 7. Oferta */
     #oferta{background:var(--green);padding:2.75rem 1rem}
     #super-offer{scroll-margin-top:56px}
+    #oferta{scroll-margin-top:var(--barra,40px)}
     #oferta > .wrap > h2{font-size:clamp(1.8rem,6vw,3rem);color:#fff;text-align:center;text-transform:uppercase;margin-bottom:.5rem}
     .offer-sub{text-align:center;color:rgba(255,255,255,.9);font-weight:600;font-size:1.05rem;margin-bottom:1.5rem}
     .plans{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
@@ -288,7 +289,7 @@
   <p class="desc">De chocolate e morango a pistache: varie a sobremesa com receitas explicadas passo a passo.</p>
   <p class="old"><s>De R$97,00</s> por apenas</p>
   <p class="price">R$10</p>
-  <a class="btn" href="#super-offer">Quero as 120 receitas</a>
+  <a class="btn" href="#oferta">Quero as 120 receitas</a>
   <div class="trust">
     <span>📱 Acesso imediato no WhatsApp</span>
     <span>🔒 Compra 100% Segura</span>
@@ -310,7 +311,7 @@
     <li><span class="ico">📱</span>Consulte no celular ou imprima</li>
     <li><span class="ico">🥄</span>Da base à finalização</li>
   </ul>
-  <a class="btn btn-sm" href="#super-offer">Pegar minhas receitas</a>
+  <a class="btn btn-sm" href="#oferta">Pegar minhas receitas</a>
 </section>
 
 <!-- 3. RECEITAS -->
@@ -353,7 +354,7 @@
       <li><span aria-hidden="true">✓</span>Coco, paçoca e sabores brasileiros</li>
       <li><span aria-hidden="true">✓</span>Sorvetes com caldas e mesclas</li>
     </ul>
-    <div class="center"><a class="btn btn-sm" href="#super-offer">Quero todas as 120 receitas</a></div>
+    <div class="center"><a class="btn btn-sm" href="#oferta">Quero todas as 120 receitas</a></div>
   </div>
 </section>
 
@@ -475,7 +476,7 @@
       <span class="g-badge">🛡️ Risco Zero</span>
       <h2>Garantia Incondicional de 15 Dias</h2>
       <p>Teste as receitas por 15 dias. Se não ficar 100% satisfeito(a), devolvemos <b>todo o seu dinheiro</b>, sem perguntas.</p>
-      <a class="btn btn-sm" href="#super-offer">Quero comprar com segurança</a>
+      <a class="btn btn-sm" href="#oferta">Quero comprar com segurança</a>
     </div>
   </div>
 </section>
@@ -508,7 +509,7 @@
     <details><summary>Qual é o prazo de garantia?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>A garantia é de 15 dias.</p></details>
     <details><summary>Posso imprimir?<span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary><p>Sim, você pode imprimir as páginas que quiser consultar na cozinha.</p></details>
   </div>
-  <div class="center"><a class="btn btn-faq" href="#super-offer">Ver Oferta</a></div>
+  <div class="center"><a class="btn btn-faq" href="#oferta">Ver Oferta</a></div>
 </section>
 
 <footer>
@@ -557,6 +558,9 @@
 <canvas id="rl-confete" hidden></canvas>
 
 <script>
+/* Ajusta a rolagem dos botões para parar logo abaixo da faixa do topo */
+(()=>{const t=document.querySelector('.topbar');const f=()=>document.documentElement.style.setProperty('--barra',t.offsetHeight+'px');f();addEventListener('resize',f);})();
+
 /* Repasse de UTMs para o checkout
    Copia os parâmetros do endereço da página (utm_source, utm_medium, utm_campaign,
    utm_content, utm_term, fbclid etc.) para os links de checkout da Wiapy.
