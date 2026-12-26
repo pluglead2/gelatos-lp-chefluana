@@ -235,7 +235,7 @@
     /* ===== ROLETA (popup da Oferta Básica) ===== */
     .rl-fundo{position:fixed;inset:0;z-index:9000;background:rgba(10,30,34,.72);display:none;align-items:center;justify-content:center;padding:14px}
     .rl-fundo.aberto{display:flex}
-    .rl-caixa{position:relative;width:100%;max-width:420px;max-height:94vh;max-height:94svh;overflow-y:auto;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.45);border-top:7px solid var(--green);animation:rlEntra .35s ease-out}
+    .rl-caixa{position:relative;width:100%;max-width:420px;max-height:94vh;max-height:94svh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.45);border-top:7px solid var(--green);animation:rlEntra .35s ease-out}
     @keyframes rlEntra{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}
     .rl-x{position:absolute;top:8px;right:10px;z-index:3;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:#444;box-shadow:0 1px 4px rgba(0,0,0,.15);font-size:22px;line-height:1;cursor:pointer}
     .rl-etapa{display:none;padding:22px 18px 20px;text-align:center}
@@ -243,6 +243,7 @@
     .rl-titulo{font-size:clamp(1.2rem,5.4vw,1.5rem);font-weight:900;color:var(--deep);line-height:1.2;text-transform:uppercase;margin:0 26px 8px}
     .rl-sub{color:var(--muted);font-size:.95rem;margin-bottom:16px}
     .rl-area{position:relative;width:min(100%,330px);margin:0 auto 18px;aspect-ratio:1}
+    .rl-disco{position:absolute;inset:0;border-radius:50%;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.18)}
     .rl-seta{position:absolute;top:-6px;left:50%;transform:translateX(-50%);z-index:2;width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-top:28px solid var(--red);filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
     .rl-seta.tique{animation:rlTique .12s ease-in-out infinite alternate}
     @keyframes rlTique{to{transform:translateX(-50%) rotate(-12deg)}}
@@ -260,7 +261,7 @@
     .rl-texto{color:var(--muted);font-size:1rem;line-height:1.45;margin-bottom:12px}
     .rl-texto strong{color:var(--price)}
     .rl-economia{display:inline-block;background:#fdecea;border:1px solid #f6c7c2;color:var(--red);font-weight:800;border-radius:999px;padding:7px 16px;margin-bottom:14px;font-size:.95rem}
-    .rl-img{width:100%;max-height:190px;object-fit:contain;border-radius:14px;margin-bottom:12px;background:var(--cream)}
+    .rl-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;margin-bottom:10px}
     .rl-lista{list-style:none;text-align:left;margin:0 0 16px;font-size:.88rem;color:var(--stone);line-height:1.4}
     .rl-lista li{padding:3px 0 3px 22px;position:relative}
     .rl-lista li::before{content:"✓";position:absolute;left:2px;color:var(--price);font-weight:900}
@@ -525,7 +526,7 @@
       <p class="rl-sub">Toque na roleta ou no botão abaixo para girar.</p>
       <div class="rl-area">
         <span class="rl-seta" id="rl-seta"></span>
-        <svg class="rl-roda" id="rl-roda" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <div class="rl-disco"><svg class="rl-roda" id="rl-roda" viewBox="-100 -100 200 200" aria-hidden="true"></svg></div>
         <span class="rl-centro"><img src="presente-3d.webp" alt="" width="128" height="128"></span>
       </div>
       <button type="button" class="rl-girar" id="rl-btn-girar">🎡 Girar roleta →</button>
@@ -537,7 +538,7 @@
         <p class="rl-ganhou">🎉 VOCÊ GANHOU!</p>
         <p class="rl-texto">Por mais <strong>R$ 10</strong> leve a <strong>Coleção Completa</strong> e ganhe <strong>6 bônus exclusivos</strong></p>
         <span class="rl-economia">Você economiza: R$ 8 reais</span>
-        <img class="rl-img" src="colecao-gelatos.webp" alt="Coleção Completa de gelatos e sorvetes" loading="lazy">
+        <img class="rl-img" src="roleta-colecao-completa.webp" alt="Coleção Completa: 250 Gelatos e Sorvetes Premium e os 6 bônus" width="900" height="600" loading="lazy">
         <ul class="rl-lista">
           <li>250 receitas de gelatos e sorvetes (130 a mais que a Básica)</li>
           <li>BÔNUS 1 - Lista de Compras por Sabor</li>
