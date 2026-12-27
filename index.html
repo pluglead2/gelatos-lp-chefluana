@@ -233,43 +233,6 @@
       .btn{animation:none}
       .c-track,.faq summary .arr{transition:none}
     }
-    /* ===== ROLETA (popup da Oferta Básica) ===== */
-    .rl-fundo{position:fixed;inset:0;z-index:9000;background:rgba(10,30,34,.72);display:none;align-items:center;justify-content:center;padding:14px}
-    .rl-fundo.aberto{display:flex}
-    .rl-caixa{position:relative;width:100%;max-width:420px;max-height:94vh;max-height:94svh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;background:#fff;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.45);border-top:7px solid var(--green);animation:rlEntra .35s ease-out}
-    @keyframes rlEntra{from{opacity:0;transform:scale(.9) translateY(14px)}to{opacity:1;transform:none}}
-    .rl-x{position:absolute;top:8px;right:10px;z-index:3;width:36px;height:36px;border:0;border-radius:50%;background:rgba(255,255,255,.9);color:#444;box-shadow:0 1px 4px rgba(0,0,0,.15);font-size:22px;line-height:1;cursor:pointer}
-    .rl-etapa{display:none;padding:22px 18px 20px;text-align:center}
-    .rl-etapa.ativa{display:block}
-    .rl-titulo{font-size:clamp(1.2rem,5.4vw,1.5rem);font-weight:900;color:var(--deep);line-height:1.2;text-transform:uppercase;margin:0 26px 8px}
-    .rl-sub{color:var(--muted);font-size:.95rem;margin-bottom:16px}
-    .rl-area{position:relative;width:min(100%,330px);margin:0 auto 18px;aspect-ratio:1}
-    .rl-disco{position:absolute;inset:0;border-radius:50%;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-    .rl-seta{position:absolute;top:-6px;left:50%;transform:translateX(-50%);z-index:2;width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-top:28px solid var(--red);filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
-    .rl-seta.tique{animation:rlTique .12s ease-in-out infinite alternate}
-    @keyframes rlTique{to{transform:translateX(-50%) rotate(-12deg)}}
-    .rl-roda{width:100%;height:100%;display:block;cursor:pointer;transform:rotate(0deg);will-change:transform}
-    .rl-roda.girando{transition:transform 5.2s cubic-bezier(.17,.67,.12,.99)}
-    .rl-centro{position:absolute;inset:0;margin:auto;width:21%;height:21%;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;pointer-events:none}
-    .rl-centro img{width:68%;height:68%;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.2))}
-    .rl-girar{width:100%;border:0;border-radius:999px;background:var(--price);color:#fff;font:inherit;font-weight:900;font-size:1.1rem;text-transform:uppercase;padding:17px 18px;cursor:pointer;box-shadow:0 8px 20px rgba(21,128,61,.35);animation:pulse 1.8s ease-in-out infinite}
-    .rl-girar:disabled{opacity:.6;animation:none;cursor:default}
-    .rl-tempo{background:var(--red);color:#fff;font-weight:800;padding:11px 46px 11px 16px;text-align:center;font-size:.95rem;position:sticky;top:0;z-index:2}
-    .rl-tempo b{font-size:1.15rem;font-variant-numeric:tabular-nums;letter-spacing:.02em}
-    #rl-resultado{padding:0}
-    #rl-resultado .rl-corpo{padding:14px 18px 18px}
-    .rl-ganhou{font-size:clamp(1.6rem,7vw,2rem);font-weight:900;color:var(--deep);margin-bottom:6px}
-    .rl-texto{color:var(--muted);font-size:1rem;line-height:1.45;margin-bottom:12px}
-    .rl-texto strong{color:var(--price)}
-    .rl-economia{display:inline-block;background:#fdecea;border:1px solid #f6c7c2;color:var(--red);font-weight:800;border-radius:999px;padding:7px 16px;margin-bottom:14px;font-size:.95rem}
-    .rl-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;margin-bottom:10px}
-    .rl-lista{list-style:none;text-align:left;margin:0 0 16px;font-size:.88rem;color:var(--stone);line-height:1.4}
-    .rl-lista li{padding:3px 0 3px 22px;position:relative}
-    .rl-lista li::before{content:"✓";position:absolute;left:2px;color:var(--price);font-weight:900}
-    .rl-sim{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border-radius:999px;background:var(--price);color:#fff;text-decoration:none;font-weight:900;font-size:1.05rem;text-transform:uppercase;padding:17px 14px;box-shadow:0 8px 20px rgba(21,128,61,.35);animation:pulse 1.8s ease-in-out infinite}
-    .rl-nao{display:inline-block;margin-top:12px;color:#777;font-size:.88rem;text-decoration:underline;padding:4px}
-    #rl-confete{position:fixed;inset:0;z-index:9500;pointer-events:none;width:100%;height:100%}
-    @media (prefers-reduced-motion:reduce){.rl-caixa,.rl-girar,.rl-sim,.rl-seta.tique{animation:none}.rl-roda.girando{transition-duration:1.5s}}
   </style>
 </head>
 <body>
@@ -407,7 +370,7 @@
         <div class="plan-foot">
           <p class="from">De R$ 97,00 por apenas</p>
           <p class="val">R$ 10</p>
-          <a class="btn" id="btn-basica" data-checkout href="https://pay.wiapy.com/x9HF_rt6m6n" target="_blank" rel="noopener">Comprar Agora</a>
+          <a class="btn" data-checkout href="https://pay.wiapy.com/x9HF_rt6m6n" target="_blank" rel="noopener">Comprar Agora</a>
         </div>
       </div>
 
@@ -434,7 +397,7 @@
         </ul>
         <div class="plan-foot">
           <p class="from">De R$ 197,00 por apenas</p>
-          <p class="val">R$ 28</p>
+          <p class="val">R$ 18</p>
           <a class="btn" data-checkout href="https://pay.wiapy.com/a3I_KokEWqq" target="_blank" rel="noopener">Comprar Agora</a>
         </div>
       </div>
@@ -517,46 +480,6 @@
   © 2026 Todos os direitos reservados.
 </footer>
 
-<!-- ===== ROLETA: popup que abre ao clicar em "Comprar Agora" da Oferta Básica ===== -->
-<div class="rl-fundo" id="roleta" role="dialog" aria-modal="true" aria-label="Roleta de presente">
-  <div class="rl-caixa" id="rl-caixa">
-    <button type="button" class="rl-x" id="rl-fechar" aria-label="Fechar">×</button>
-
-    <div class="rl-etapa ativa" id="rl-girar-etapa">
-      <p class="rl-titulo">🎁 Gire a roleta e ganhe um presente especial!</p>
-      <p class="rl-sub">Toque na roleta ou no botão abaixo para girar.</p>
-      <div class="rl-area">
-        <span class="rl-seta" id="rl-seta"></span>
-        <div class="rl-disco"><svg class="rl-roda" id="rl-roda" viewBox="-100 -100 200 200" aria-hidden="true"></svg></div>
-        <span class="rl-centro"><img src="presente-3d.webp" alt="" width="128" height="128"></span>
-      </div>
-      <button type="button" class="rl-girar" id="rl-btn-girar">🎡 Girar roleta →</button>
-    </div>
-
-    <div class="rl-etapa" id="rl-resultado">
-      <div class="rl-tempo">⏰ Esta oferta expira em <b id="rl-relogio">05:00</b></div>
-      <div class="rl-corpo">
-        <p class="rl-ganhou">🎉 VOCÊ GANHOU!</p>
-        <p class="rl-texto">Por mais <strong>R$ 10</strong> leve a <strong>Coleção Completa</strong> e ganhe <strong>6 bônus exclusivos</strong></p>
-        <span class="rl-economia">Você economiza: R$ 8 reais</span>
-        <img class="rl-img" src="roleta-colecao-completa.webp" alt="Coleção Completa: 250 Gelatos e Sorvetes Premium e os 6 bônus" width="900" height="600" loading="lazy">
-        <ul class="rl-lista">
-          <li>250 receitas de gelatos e sorvetes (130 a mais que a Básica)</li>
-          <li>BÔNUS 1 - Lista de Compras por Sabor</li>
-          <li>BÔNUS 2 - Combinações para Servir e Compartilhar</li>
-          <li>BÔNUS 3 - Guia de Congelamento e Serviço</li>
-          <li>BÔNUS 4 - Caldas e Coberturas Caseiras</li>
-          <li>BÔNUS 5 - Guia de Textura</li>
-          <li>BÔNUS 6 - Sobremesas Montadas com Sorvete</li>
-        </ul>
-        <a class="rl-sim" data-checkout href="https://pay.wiapy.com/urrVYR6Fa0?src=roleta" target="_blank" rel="noopener">Sim, quero a Coleção Completa →</a>
-        <a class="rl-nao" data-checkout href="https://pay.wiapy.com/x9HF_rt6m6n" target="_blank" rel="noopener">Não, obrigado. Quero só a Coleção Básica por R$ 10.</a>
-      </div>
-    </div>
-  </div>
-</div>
-<canvas id="rl-confete" hidden></canvas>
-
 <script>
 /* Ajusta a rolagem dos botões para parar logo abaixo da faixa do topo */
 (()=>{const t=document.querySelector('.topbar');const f=()=>document.documentElement.style.setProperty('--barra',t.offsetHeight+'px');f();addEventListener('resize',f);})();
@@ -614,132 +537,6 @@
   document.addEventListener('visibilitychange',schedule);
   new IntersectionObserver(en=>{inView=en[0].isIntersecting;schedule();},{threshold:.2}).observe(sec);
   show(0);
-})();
-</script>
-<script>
-/* ===== ROLETA =====
-   - Abre ao clicar em "Comprar Agora" da Oferta Básica.
-   - Sempre para em "COLEÇÃO COMPLETA + R$ 10" (posição varia dentro da fatia).
-   - Oferta vale 5 minutos contados a partir da 1ª visita do dia.
-     Depois disso o botão da Básica vai direto para o checkout de R$ 10.
-   - Se voltar em outro dia, começa de novo (roleta para girar). */
-(()=>{
-  const DURACAO = 5*60*1000;           /* 5 minutos */
-  const CHAVE = 'roleta_gelatos_v1';
-  const FATIAS = [                     /* em sentido horário, começando do topo */
-    {t:['COLEÇÃO','COMPLETA','+ R$ 10'], premio:true},
-    {t:['+130','receitas']},
-    {t:['Bônus','extras']},
-    {t:['Caldas e','Coberturas']},
-    {t:['COLEÇÃO','COMPLETA','+ R$ 10'], premio:true},
-    {t:['+130','receitas']},
-    {t:['Bônus','extras']},
-    {t:['Lista de','Compras']}
-  ];
-
-  const hoje = (()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();})();
-  let est = null;
-  try{ est = JSON.parse(localStorage.getItem(CHAVE)||'null'); }catch(e){}
-  if(!est || est.dia!==hoje){ est = {dia:hoje, inicio:Date.now(), girou:false}; salvar(); }
-  function salvar(){ try{ localStorage.setItem(CHAVE, JSON.stringify(est)); }catch(e){} }
-  const restante = ()=> est.inicio + DURACAO - Date.now();
-
-  const fundo=document.getElementById('roleta'), caixa=document.getElementById('rl-caixa');
-  const roda=document.getElementById('rl-roda'), seta=document.getElementById('rl-seta');
-  const btnGirar=document.getElementById('rl-btn-girar'), relogio=document.getElementById('rl-relogio');
-  const etapaGirar=document.getElementById('rl-girar-etapa'), etapaRes=document.getElementById('rl-resultado');
-  const btnBasica=document.getElementById('btn-basica');
-
-  /* desenha a roleta */
-  const N=FATIAS.length, ANG=360/N, R=96, NS='http://www.w3.org/2000/svg';
-  const pt=(a,r)=>[ (r*Math.sin(a*Math.PI/180)).toFixed(2), (-r*Math.cos(a*Math.PI/180)).toFixed(2) ];
-  let svg='<circle r="99" fill="#07565c"/><circle r="'+(R+.5)+'" fill="#fff"/>';
-  FATIAS.forEach((f,i)=>{
-    const a1=i*ANG, a2=a1+ANG, [x1,y1]=pt(a1,R), [x2,y2]=pt(a2,R);
-    const escura = i%2===0, cor = escura ? '#07565c' : '#d9e8dc', txt = escura ? '#ffffff' : '#07565c';
-    svg+='<path d="M0,0 L'+x1+','+y1+' A'+R+','+R+' 0 0 1 '+x2+','+y2+' Z" fill="'+cor+'" stroke="#fff" stroke-width="1.2"/>';
-    const tam = f.premio ? 9.2 : (f.t.some(l=>l.length>8) ? 8.2 : 9.4), y0 = -R*0.64 - (f.t.length-1)*tam*0.55;
-    svg+='<g transform="rotate('+(a1+ANG/2)+')" fill="'+txt+'" font-weight="900" font-size="'+tam+'" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">';
-    f.t.forEach((l,k)=>{ svg+='<text x="0" y="'+(y0+k*tam*1.1).toFixed(1)+'">'+l+'</text>'; });
-    svg+='</g>';
-  });
-  for(let i=0;i<N*2;i++){ const [x,y]=pt(i*ANG/2,97.5); svg+='<circle cx="'+x+'" cy="'+y+'" r="1.6" fill="#fff"/>'; }
-  roda.innerHTML=svg;
-
-  /* abrir / fechar */
-  let timer=null;
-  function abrir(){
-    mostrar(est.girou ? 'res' : 'girar');
-    fundo.classList.add('aberto'); document.body.style.overflow='hidden';
-    atualizarRelogio(); clearInterval(timer); timer=setInterval(atualizarRelogio,1000);
-  }
-  function fechar(){ fundo.classList.remove('aberto'); document.body.style.overflow=''; clearInterval(timer); }
-  function mostrar(q){ etapaGirar.classList.toggle('ativa',q==='girar'); etapaRes.classList.toggle('ativa',q==='res'); caixa.scrollTop=0; }
-  function atualizarRelogio(){
-    const ms=restante();
-    if(ms<=0){ fechar(); liberarBasica(); return; }       /* acabou o tempo: fecha e a Básica passa a ir direto ao checkout */
-    const s=Math.ceil(ms/1000); relogio.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
-  }
-
-  /* Enquanto a oferta vale, o botão da Básica NÃO é link de checkout (só abre a roleta).
-     Quando os 5 min acabam, ele volta a ser o link de R$ 10 (com as UTMs). */
-  function liberarBasica(){
-    const nao=document.querySelector('.rl-nao');
-    btnBasica.setAttribute('href', nao.href); btnBasica.setAttribute('target','_blank');
-  }
-  if(restante()>0){
-    btnBasica.setAttribute('href','#roleta'); btnBasica.removeAttribute('target');
-    setTimeout(()=>{ fechar(); liberarBasica(); }, restante()+50);
-  } else { liberarBasica(); }
-  btnBasica.addEventListener('click',e=>{
-    if(restante()>0){ e.preventDefault(); e.stopImmediatePropagation(); abrir(); }
-  }, true);
-  document.getElementById('rl-fechar').addEventListener('click',fechar);
-  fundo.addEventListener('click',e=>{ if(e.target===fundo) fechar(); });
-  document.addEventListener('keydown',e=>{ if(e.key==='Escape' && fundo.classList.contains('aberto')) fechar(); });
-
-  /* girar: sempre cai numa fatia "COLEÇÃO COMPLETA + R$ 10" */
-  let girando=false;
-  function girar(){
-    if(girando || est.girou) return;
-    girando=true; btnGirar.disabled=true; btnGirar.textContent='Girando...';
-    const premios=FATIAS.map((f,i)=>f.premio?i:-1).filter(i=>i>=0);
-    const alvo=premios[Math.floor(Math.random()*premios.length)];
-    const desvio=(Math.random()*2-1)*(ANG/2-2.5);      /* do centro até quase a borda da fatia */
-    const pararEm=(alvo*ANG+ANG/2+desvio+360)%360;
-    const voltas=6+Math.floor(Math.random()*2);
-    const final=voltas*360+(360-pararEm);
-    roda.classList.add('girando'); seta.classList.add('tique');
-    requestAnimationFrame(()=>{ roda.style.transform='rotate('+final+'deg)'; });
-    let fim=false;
-    const terminar=()=>{
-      if(fim) return; fim=true;
-      seta.classList.remove('tique');
-      est.girou=true; salvar();
-      setTimeout(()=>{ if(restante()<=0){ fechar(); return; } mostrar('res'); confete(); },900);
-    };
-    roda.addEventListener('transitionend',terminar,{once:true});
-    setTimeout(terminar,6000);
-  }
-  btnGirar.addEventListener('click',girar);
-  roda.addEventListener('click',girar);
-
-  /* confetes */
-  function confete(){
-    const cv=document.getElementById('rl-confete'), cx=cv.getContext('2d');
-    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    cv.hidden=false; const dpr=Math.min(window.devicePixelRatio||1,2);
-    cv.width=innerWidth*dpr; cv.height=innerHeight*dpr; cx.scale(dpr,dpr);
-    const cores=['#15803d','#07565c','#f59e0b','#ef4444','#3b82f6','#ec4899','#facc15','#ffffff'];
-    const p=[...Array(170)].map(()=>({x:innerWidth/2+(Math.random()-.5)*innerWidth*.3,y:innerHeight*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*13-4,w:5+Math.random()*6,h:8+Math.random()*7,r:Math.random()*6,vr:(Math.random()-.5)*.35,c:cores[Math.floor(Math.random()*cores.length)]}));
-    const t0=performance.now();
-    (function quadro(t){
-      cx.clearRect(0,0,innerWidth,innerHeight);
-      p.forEach(q=>{ q.vy+=.32; q.vx*=.99; q.x+=q.vx; q.y+=q.vy; q.r+=q.vr;
-        cx.save(); cx.translate(q.x,q.y); cx.rotate(q.r); cx.fillStyle=q.c; cx.fillRect(-q.w/2,-q.h/2,q.w,q.h*Math.abs(Math.cos(q.r))); cx.restore(); });
-      if(t-t0<3800) requestAnimationFrame(quadro); else { cx.clearRect(0,0,innerWidth,innerHeight); cv.hidden=true; }
-    })(t0);
-  }
 })();
 </script>
 </body>
