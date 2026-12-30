@@ -6,8 +6,8 @@
   <meta name="robots" content="noindex">
   <title>120 Gelatos e Sorvetes Caseiros Cremosos | Chef Natasha</title>
   <meta name="description" content="Faça gelatos cremosos e econômicos em casa, sem sorveteira. 120 receitas explicadas passo a passo.">
-  <link rel="preload" as="image" href="banner-mesa-quadrado.webp"
-        imagesrcset="banner-mesa-quadrado-640.webp 640w, banner-mesa-quadrado.webp 1050w"
+  <link rel="preload" as="image" href="banner-natasha.webp"
+        imagesrcset="banner-natasha-640.webp 640w, banner-natasha.webp 1050w"
         imagesizes="(max-width: 639px) min(calc(100vw - 32px), 42svh), 773px">
 
   <script>window.infinnite=window.infinnite||function(){(infinnite.q=infinnite.q||[]).push(arguments)};</script>
@@ -33,9 +33,15 @@
 
   <style>
     :root{
-      --green:#07565c; --green-dark:#05454a; --deep:#102738; --navy:#20445a;
-      --cream:#edf5f4; --mint:#d9e8dc; --price:#15803d; --red:#dc2626;
-      --text:#3f4b4f; --muted:#6b7478; --stone:#44403c;
+      /* Paleta "sorveteria": chocolate, morango, pistache, manga e baunilha */
+      --choco:#5b2e1a; --choco-dark:#3f1f11;
+      --morango:#e0436f; --morango-dark:#c22d59; --rosa:#ffe6ee;
+      --pistache:#6f9f2f; --pistache-dark:#4c7a1c;
+      --manga:#f6a623; --baunilha:#fff7ec; --creme:#fdebd8;
+      /* nomes usados no resto do código */
+      --green:var(--choco); --green-dark:var(--choco-dark); --deep:var(--choco-dark); --navy:var(--morango);
+      --cream:var(--baunilha); --mint:var(--rosa); --price:var(--pistache-dark); --red:#d93025;
+      --text:#4a3a33; --muted:#7a6a62; --stone:#4a3a33;
     }
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -233,6 +239,50 @@
       .btn{animation:none}
       .c-track,.faq summary .arr{transition:none}
     }
+    /* ===== Paleta sorveteria (ajustes de cor) ===== */
+    .topbar{background:var(--choco);border-bottom:4px solid transparent;border-image:linear-gradient(90deg,var(--morango) 0 33.3%,var(--manga) 33.3% 66.6%,var(--pistache) 66.6% 100%) 1}
+    .hero h1 span{color:var(--morango)}
+    .btn{background:linear-gradient(180deg,#ec5a85,var(--morango-dark));box-shadow:0 8px 20px rgba(194,45,89,.32)}
+    .btn:hover{background:linear-gradient(180deg,#e04a77,#a8234b)}
+    @keyframes pulse{0%,100%{box-shadow:0 8px 20px rgba(194,45,89,.32),0 0 0 0 rgba(224,67,111,.4)}50%{box-shadow:0 8px 20px rgba(194,45,89,.32),0 0 0 10px rgba(224,67,111,0)}}
+    a:focus-visible,summary:focus-visible,button:focus-visible{outline-color:var(--morango)}
+    .benefits{background:#fffaf3}
+    .ico{background:linear-gradient(135deg,var(--rosa),#fff1d6)}
+    .recipes{background:linear-gradient(180deg,var(--rosa),#fff3e6)}
+    .recipe img{background:#fbeee2}
+    .recipe figcaption{color:var(--choco)}
+    .checklist li{background:var(--baunilha);border-color:#f3dcc6;color:var(--choco-dark)}
+    .checklist li span{background:#e7f2d6;color:var(--pistache-dark)}
+    .chk{background:rgba(224,67,111,.14);color:var(--morango)}
+    .bonus{background:linear-gradient(180deg,var(--baunilha),var(--creme))}
+    .bonus-item img{background:#fdf0e1}
+    .bonus-label{background:var(--rosa);color:var(--morango-dark);border-color:#f7c3d3}
+    .free{background:#e7f2d6;color:var(--pistache-dark)}
+    .bonus-total{background:var(--choco)}
+    #oferta{background:radial-gradient(circle at 15% 0%,#7a3f25 0,transparent 45%),var(--choco)}
+    .plan{border-top-color:var(--morango)}
+    .plan.premium{border-top-color:var(--pistache)}
+    .tag span{background:var(--rosa);color:var(--morango-dark)}
+    .premium .tag span{background:var(--morango);color:#fff}
+    .plan h3{color:var(--choco)}
+    .bonus-title{color:var(--morango-dark)}
+    .testimonials{background:var(--rosa)}
+    .hint{color:#7a4a33}
+    .c-window{border-color:#f3cdd8;box-shadow:0 10px 28px rgba(91,46,26,.1)}
+    .c-arrow{background:var(--morango)}
+    .c-dots button::after{background:#efb9c9}
+    .c-dots button[aria-current="true"]::after{background:var(--morango)}
+    .guarantee{background:var(--rosa)}
+    .g-badge{background:rgba(111,159,47,.14);color:var(--pistache-dark)}
+    .g-card h2{color:var(--choco)}
+    .r-card{border-color:#f5e3d2}
+    .r-card h3{color:var(--choco)}
+    .faq{background:var(--baunilha)}
+    .faq summary{color:var(--choco)}
+    .faq summary .arr{background:var(--creme);color:var(--choco)}
+    .btn-faq{background:var(--choco);box-shadow:0 8px 20px rgba(91,46,26,.3)}
+    .btn-faq:hover{background:var(--choco-dark)}
+    footer{background:var(--choco-dark)}
   </style>
 <!-- Rastreador do checkout Cakto -->
 <script src="https://api.cakto.com.br/api/product/checkout/tracker.js" async></script>
@@ -246,8 +296,8 @@
   <h1>120 Gelatos e Sorvetes <span>Caseiros Cremosos</span></h1>
   <p class="sub">Faça gelatos cremosos e econômicos em casa, sem sorveteira.</p>
   <img class="hero-img"
-       src="banner-mesa-quadrado.webp"
-       srcset="banner-mesa-quadrado-640.webp 640w, banner-mesa-quadrado.webp 1050w"
+       src="banner-natasha.webp"
+       srcset="banner-natasha-640.webp 640w, banner-natasha.webp 1050w"
        sizes="(max-width: 639px) min(calc(100vw - 32px), 42svh), 773px"
        width="1050" height="1050" fetchpriority="high" decoding="async"
        alt="Livro e app com 120 receitas de gelatos e sorvetes da Chef Natasha">
